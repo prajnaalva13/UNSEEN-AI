@@ -1,0 +1,1573 @@
+[
+  {
+    "title": "UI/UX Design",
+    "tags": [
+      "drawing",
+      "design",
+      "technology",
+      "creativity"
+    ],
+    "strength": "Visual thinking",
+    "steps": [
+      "Learn Figma",
+      "Redesign an app",
+      "Build a portfolio"
+    ],
+    "id": "OPP-001"
+  },
+  {
+    "title": "Data Science",
+    "tags": [
+      "math",
+      "coding",
+      "analysis",
+      "statistics"
+    ],
+    "strength": "Analytical thinking",
+    "steps": [
+      "Learn Python",
+      "Study statistics",
+      "Analyze a dataset"
+    ],
+    "id": "OPP-002"
+  },
+  {
+    "title": "Educational Technology",
+    "tags": [
+      "teaching",
+      "technology",
+      "helping",
+      "design"
+    ],
+    "strength": "Creative communication",
+    "steps": [
+      "Identify a learning problem",
+      "Design a solution",
+      "Build a prototype"
+    ],
+    "id": "OPP-003"
+  },
+  {
+    "title": "Entrepreneurship",
+    "tags": [
+      "business",
+      "leadership",
+      "innovation",
+      "marketing"
+    ],
+    "strength": "Initiative",
+    "steps": [
+      "Identify a problem",
+      "Research customers",
+      "Create a business plan"
+    ],
+    "id": "OPP-004"
+  },
+  {
+    "title": "Game Development",
+    "tags": [
+      "gaming",
+      "coding",
+      "drawing",
+      "creativity"
+    ],
+    "strength": "Creative problem solving",
+    "steps": [
+      "Learn a game engine",
+      "Design a game",
+      "Build a prototype"
+    ],
+    "id": "OPP-005"
+  },
+  {
+    "title": "Digital Marketing",
+    "tags": [
+      "business",
+      "writing",
+      "social media",
+      "creativity"
+    ],
+    "strength": "Communication",
+    "steps": [
+      "Learn SEO",
+      "Create content",
+      "Analyze engagement"
+    ],
+    "id": "OPP-006"
+  },
+  {
+    "title": "Cybersecurity",
+    "tags": [
+      "coding",
+      "technology",
+      "security",
+      "problem solving"
+    ],
+    "strength": "Logical thinking",
+    "steps": [
+      "Learn networking",
+      "Study security basics",
+      "Practice in legal labs"
+    ],
+    "id": "OPP-007"
+  },
+  {
+    "title": "Environmental Technology",
+    "tags": [
+      "nature",
+      "environment",
+      "science",
+      "technology"
+    ],
+    "strength": "Systems thinking",
+    "steps": [
+      "Study environmental problems",
+      "Research solutions",
+      "Build a small project"
+    ],
+    "id": "OPP-008"
+  },
+  {
+    "title": "Content Creation",
+    "tags": [
+      "writing",
+      "video",
+      "communication",
+      "creativity"
+    ],
+    "strength": "Storytelling",
+    "steps": [
+      "Choose a topic",
+      "Create content",
+      "Collect feedback"
+    ],
+    "id": "OPP-009"
+  },
+  {
+    "title": "Healthcare Technology",
+    "tags": [
+      "health",
+      "biology",
+      "technology",
+      "helping"
+    ],
+    "strength": "Interdisciplinary thinking",
+    "steps": [
+      "Research healthcare needs",
+      "Study digital health",
+      "Design a prototype"
+    ],
+    "id": "OPP-010"
+  },
+  {
+    "title": "Robotics",
+    "tags": [
+      "electronics",
+      "coding",
+      "engineering",
+      "math"
+    ],
+    "strength": "Technical problem solving",
+    "steps": [
+      "Learn Arduino",
+      "Study sensors",
+      "Build a robot"
+    ],
+    "id": "OPP-011"
+  },
+  {
+    "title": "Social Entrepreneurship",
+    "tags": [
+      "helping",
+      "business",
+      "leadership",
+      "social impact"
+    ],
+    "strength": "Social problem solving",
+    "steps": [
+      "Identify a community problem",
+      "Interview users",
+      "Test a solution"
+    ],
+    "id": "OPP-012"
+  },
+  {
+    "title": "Scientific Research",
+    "tags": [
+      "science",
+      "curiosity",
+      "analysis",
+      "biology"
+    ],
+    "strength": "Investigative thinking",
+    "steps": [
+      "Choose a research question",
+      "Read studies",
+      "Conduct a small experiment"
+    ],
+    "id": "OPP-013"
+  },
+  {
+    "title": "Financial Technology",
+    "tags": [
+      "finance",
+      "math",
+      "business",
+      "coding"
+    ],
+    "strength": "Numerical reasoning",
+    "steps": [
+      "Learn finance basics",
+      "Study Python",
+      "Build a budgeting tool"
+    ],
+    "id": "OPP-014"
+  },
+  {
+    "title": "Technical Writing",
+    "tags": [
+      "writing",
+      "technology",
+      "teaching",
+      "communication"
+    ],
+    "strength": "Explaining complex ideas",
+    "steps": [
+      "Study documentation",
+      "Write a tutorial",
+      "Build a writing portfolio"
+    ],
+    "id": "OPP-015"
+  },
+  {
+    "title": "Accessibility Design",
+    "tags": [
+      "design",
+      "technology",
+      "helping"
+    ],
+    "strength": "Inclusive thinking",
+    "steps": [
+      "Audit an app",
+      "Learn accessibility basics",
+      "Redesign an inaccessible screen"
+    ],
+    "id": "OPP-016"
+  },
+  {
+    "title": "Science Communication",
+    "tags": [
+      "science",
+      "writing",
+      "communication"
+    ],
+    "strength": "Scientific storytelling",
+    "steps": [
+      "Choose a science topic",
+      "Write a simple explanation",
+      "Create an infographic"
+    ],
+    "id": "OPP-017"
+  },
+  {
+    "title": "Agricultural Technology",
+    "tags": [
+      "nature",
+      "science",
+      "electronics",
+      "technology"
+    ],
+    "strength": "Practical innovation",
+    "steps": [
+      "Study farming problems",
+      "Explore sensors",
+      "Prototype a soil monitor"
+    ],
+    "id": "OPP-018"
+  },
+  {
+    "title": "Sustainable Product Design",
+    "tags": [
+      "environment",
+      "design",
+      "creativity"
+    ],
+    "strength": "Resourceful thinking",
+    "steps": [
+      "Research sustainable materials",
+      "Sketch a product",
+      "Build a recycled prototype"
+    ],
+    "id": "OPP-019"
+  },
+  {
+    "title": "Health Data Analytics",
+    "tags": [
+      "health",
+      "biology",
+      "math",
+      "analysis"
+    ],
+    "strength": "Analytical exploration",
+    "steps": [
+      "Learn spreadsheets",
+      "Find public health data",
+      "Create a dashboard"
+    ],
+    "id": "OPP-020"
+  },
+  {
+    "title": "Learning Experience Design",
+    "tags": [
+      "teaching",
+      "design",
+      "writing",
+      "helping"
+    ],
+    "strength": "Learning design",
+    "steps": [
+      "Identify a learning need",
+      "Create a lesson",
+      "Test with a learner"
+    ],
+    "id": "OPP-021"
+  },
+  {
+    "title": "Community Technology",
+    "tags": [
+      "technology",
+      "coding",
+      "helping",
+      "social impact"
+    ],
+    "strength": "Community problem solving",
+    "steps": [
+      "Interview community members",
+      "Identify a need",
+      "Build a simple tool"
+    ],
+    "id": "OPP-022"
+  },
+  {
+    "title": "Creative Coding",
+    "tags": [
+      "coding",
+      "drawing",
+      "design",
+      "creativity"
+    ],
+    "strength": "Computational creativity",
+    "steps": [
+      "Learn p5.js",
+      "Create interactive artwork",
+      "Publish a project"
+    ],
+    "id": "OPP-023"
+  },
+  {
+    "title": "Business Analytics",
+    "tags": [
+      "business",
+      "math",
+      "analysis",
+      "statistics"
+    ],
+    "strength": "Strategic reasoning",
+    "steps": [
+      "Learn spreadsheets",
+      "Analyze sample sales",
+      "Create a report"
+    ],
+    "id": "OPP-024"
+  },
+  {
+    "title": "Product Management",
+    "tags": [
+      "business",
+      "technology",
+      "leadership",
+      "communication"
+    ],
+    "strength": "Strategic coordination",
+    "steps": [
+      "Identify user needs",
+      "Prioritize features",
+      "Create a product roadmap"
+    ],
+    "id": "OPP-025"
+  },
+  {
+    "title": "Citizen Science",
+    "tags": [
+      "nature",
+      "science",
+      "curiosity",
+      "environment"
+    ],
+    "strength": "Observation",
+    "steps": [
+      "Choose a local research topic",
+      "Collect observations",
+      "Summarize findings"
+    ],
+    "id": "OPP-026"
+  },
+  {
+    "title": "Educational Game Design",
+    "tags": [
+      "gaming",
+      "teaching",
+      "drawing",
+      "coding"
+    ],
+    "strength": "Playful learning design",
+    "steps": [
+      "Choose a learning goal",
+      "Design game mechanics",
+      "Build a simple game"
+    ],
+    "id": "OPP-027"
+  },
+  {
+    "title": "Assistive Technology",
+    "tags": [
+      "helping",
+      "electronics",
+      "engineering",
+      "technology"
+    ],
+    "strength": "Empathetic innovation",
+    "steps": [
+      "Research accessibility needs",
+      "Sketch a solution",
+      "Test a safe prototype"
+    ],
+    "id": "OPP-028"
+  },
+  {
+    "title": "Social Impact Storytelling",
+    "tags": [
+      "writing",
+      "video",
+      "helping",
+      "communication"
+    ],
+    "strength": "Empathetic communication",
+    "steps": [
+      "Choose a social issue",
+      "Gather consent-based stories",
+      "Create an awareness video"
+    ],
+    "id": "OPP-029"
+  },
+  {
+    "title": "Green Entrepreneurship",
+    "tags": [
+      "environment",
+      "business",
+      "innovation",
+      "nature"
+    ],
+    "strength": "Sustainable innovation",
+    "steps": [
+      "Identify an environmental need",
+      "Interview potential users",
+      "Test a sustainable business idea"
+    ],
+    "id": "OPP-030"
+  },
+  {
+    "title": "Artificial Intelligence Engineering",
+    "tags": [
+      "coding",
+      "math",
+      "technology",
+      "ai"
+    ],
+    "strength": "Algorithmic thinking",
+    "steps": [
+      "Learn Python",
+      "Study machine learning",
+      "Build an AI prototype"
+    ],
+    "id": "OPP-031"
+  },
+  {
+    "title": "Machine Learning Engineering",
+    "tags": [
+      "coding",
+      "statistics",
+      "math",
+      "ai"
+    ],
+    "strength": "Predictive reasoning",
+    "steps": [
+      "Learn NumPy",
+      "Train a simple model",
+      "Evaluate predictions"
+    ],
+    "id": "OPP-032"
+  },
+  {
+    "title": "Web Development",
+    "tags": [
+      "coding",
+      "design",
+      "technology"
+    ],
+    "strength": "Digital construction",
+    "steps": [
+      "Learn HTML and CSS",
+      "Learn JavaScript",
+      "Build a website"
+    ],
+    "id": "OPP-033"
+  },
+  {
+    "title": "Mobile App Development",
+    "tags": [
+      "coding",
+      "design",
+      "technology"
+    ],
+    "strength": "Application development",
+    "steps": [
+      "Learn Flutter",
+      "Design app screens",
+      "Build a mobile app"
+    ],
+    "id": "OPP-034"
+  },
+  {
+    "title": "Cloud Computing",
+    "tags": [
+      "coding",
+      "technology",
+      "networking"
+    ],
+    "strength": "Systems thinking",
+    "steps": [
+      "Learn Linux",
+      "Explore cloud services",
+      "Deploy a small application"
+    ],
+    "id": "OPP-035"
+  },
+  {
+    "title": "DevOps Engineering",
+    "tags": [
+      "coding",
+      "automation",
+      "technology"
+    ],
+    "strength": "Process optimization",
+    "steps": [
+      "Learn Git",
+      "Explore Docker",
+      "Build a deployment pipeline"
+    ],
+    "id": "OPP-036"
+  },
+  {
+    "title": "Data Engineering",
+    "tags": [
+      "coding",
+      "analysis",
+      "databases"
+    ],
+    "strength": "Data organization",
+    "steps": [
+      "Learn SQL",
+      "Build a data pipeline",
+      "Validate data quality"
+    ],
+    "id": "OPP-037"
+  },
+  {
+    "title": "Software Testing",
+    "tags": [
+      "coding",
+      "problem solving",
+      "testing"
+    ],
+    "strength": "Attention to detail",
+    "steps": [
+      "Learn testing concepts",
+      "Write test cases",
+      "Automate regression tests"
+    ],
+    "id": "OPP-038"
+  },
+  {
+    "title": "Database Administration",
+    "tags": [
+      "databases",
+      "coding",
+      "technology"
+    ],
+    "strength": "Structured organization",
+    "steps": [
+      "Learn SQL",
+      "Design a database",
+      "Practice backup and recovery"
+    ],
+    "id": "OPP-039"
+  },
+  {
+    "title": "Network Engineering",
+    "tags": [
+      "networking",
+      "technology",
+      "problem solving"
+    ],
+    "strength": "Infrastructure reasoning",
+    "steps": [
+      "Learn networking basics",
+      "Simulate a network",
+      "Troubleshoot connectivity"
+    ],
+    "id": "OPP-040"
+  },
+  {
+    "title": "Internet of Things",
+    "tags": [
+      "electronics",
+      "coding",
+      "engineering"
+    ],
+    "strength": "Connected systems thinking",
+    "steps": [
+      "Learn Arduino",
+      "Connect a sensor",
+      "Build a monitoring device"
+    ],
+    "id": "OPP-041"
+  },
+  {
+    "title": "AI Automation",
+    "tags": [
+      "ai",
+      "coding",
+      "automation",
+      "business"
+    ],
+    "strength": "Workflow optimization",
+    "steps": [
+      "Identify repetitive tasks",
+      "Learn automation tools",
+      "Build an automated workflow"
+    ],
+    "id": "OPP-042"
+  },
+  {
+    "title": "Human Computer Interaction",
+    "tags": [
+      "design",
+      "psychology",
+      "technology",
+      "research"
+    ],
+    "strength": "Human-centered reasoning",
+    "steps": [
+      "Study interaction principles",
+      "Observe user behavior",
+      "Test an interface"
+    ],
+    "id": "OPP-043"
+  },
+  {
+    "title": "Computer Vision",
+    "tags": [
+      "ai",
+      "coding",
+      "math",
+      "photography"
+    ],
+    "strength": "Visual computation",
+    "steps": [
+      "Learn image processing",
+      "Train an image classifier",
+      "Evaluate results"
+    ],
+    "id": "OPP-044"
+  },
+  {
+    "title": "Natural Language Processing",
+    "tags": [
+      "ai",
+      "coding",
+      "writing",
+      "languages"
+    ],
+    "strength": "Language analysis",
+    "steps": [
+      "Learn text processing",
+      "Explore language models",
+      "Build a text classifier"
+    ],
+    "id": "OPP-045"
+  },
+  {
+    "title": "E-commerce Entrepreneurship",
+    "tags": [
+      "business",
+      "marketing",
+      "design"
+    ],
+    "strength": "Commercial creativity",
+    "steps": [
+      "Research customer needs",
+      "Choose a product",
+      "Create a sample storefront"
+    ],
+    "id": "OPP-046"
+  },
+  {
+    "title": "Business Consulting",
+    "tags": [
+      "business",
+      "communication",
+      "analysis"
+    ],
+    "strength": "Strategic problem solving",
+    "steps": [
+      "Study business cases",
+      "Analyze a local business",
+      "Prepare recommendations"
+    ],
+    "id": "OPP-047"
+  },
+  {
+    "title": "Startup Operations",
+    "tags": [
+      "business",
+      "leadership",
+      "organization"
+    ],
+    "strength": "Operational coordination",
+    "steps": [
+      "Map startup processes",
+      "Create task workflows",
+      "Design an operations plan"
+    ],
+    "id": "OPP-048"
+  },
+  {
+    "title": "Human Resource Management",
+    "tags": [
+      "psychology",
+      "helping",
+      "leadership",
+      "communication"
+    ],
+    "strength": "People development",
+    "steps": [
+      "Study recruitment",
+      "Design interview questions",
+      "Create an onboarding plan"
+    ],
+    "id": "OPP-049"
+  },
+  {
+    "title": "Supply Chain Management",
+    "tags": [
+      "business",
+      "logistics",
+      "analysis"
+    ],
+    "strength": "Resource coordination",
+    "steps": [
+      "Study supply chains",
+      "Map product movement",
+      "Analyze delivery efficiency"
+    ],
+    "id": "OPP-050"
+  },
+  {
+    "title": "Event Management",
+    "tags": [
+      "organization",
+      "leadership",
+      "communication",
+      "creativity"
+    ],
+    "strength": "Project coordination",
+    "steps": [
+      "Plan a small event",
+      "Create a budget",
+      "Evaluate participant feedback"
+    ],
+    "id": "OPP-051"
+  },
+  {
+    "title": "Market Research",
+    "tags": [
+      "business",
+      "research",
+      "statistics",
+      "marketing"
+    ],
+    "strength": "Consumer insight",
+    "steps": [
+      "Design a survey",
+      "Collect responses",
+      "Analyze market patterns"
+    ],
+    "id": "OPP-052"
+  },
+  {
+    "title": "Brand Strategy",
+    "tags": [
+      "business",
+      "design",
+      "marketing",
+      "communication"
+    ],
+    "strength": "Brand storytelling",
+    "steps": [
+      "Study existing brands",
+      "Develop a brand identity",
+      "Create a campaign proposal"
+    ],
+    "id": "OPP-053"
+  },
+  {
+    "title": "Freelance Entrepreneurship",
+    "tags": [
+      "business",
+      "creativity",
+      "communication"
+    ],
+    "strength": "Independent initiative",
+    "steps": [
+      "Identify a service",
+      "Build a portfolio",
+      "Draft a client proposal"
+    ],
+    "id": "OPP-054"
+  },
+  {
+    "title": "Operations Management",
+    "tags": [
+      "business",
+      "analysis",
+      "organization"
+    ],
+    "strength": "Process improvement",
+    "steps": [
+      "Map a workflow",
+      "Identify bottlenecks",
+      "Propose improvements"
+    ],
+    "id": "OPP-055"
+  },
+  {
+    "title": "Graphic Design",
+    "tags": [
+      "drawing",
+      "design",
+      "creativity"
+    ],
+    "strength": "Visual communication",
+    "steps": [
+      "Learn composition",
+      "Practice typography",
+      "Create a poster portfolio"
+    ],
+    "id": "OPP-056"
+  },
+  {
+    "title": "Animation",
+    "tags": [
+      "drawing",
+      "video",
+      "creativity",
+      "design"
+    ],
+    "strength": "Motion storytelling",
+    "steps": [
+      "Learn animation principles",
+      "Create a storyboard",
+      "Animate a short scene"
+    ],
+    "id": "OPP-057"
+  },
+  {
+    "title": "3D Modeling",
+    "tags": [
+      "drawing",
+      "design",
+      "engineering",
+      "creativity"
+    ],
+    "strength": "Spatial visualization",
+    "steps": [
+      "Learn Blender",
+      "Model a simple object",
+      "Create a rendered scene"
+    ],
+    "id": "OPP-058"
+  },
+  {
+    "title": "Photography",
+    "tags": [
+      "photography",
+      "creativity",
+      "design"
+    ],
+    "strength": "Visual observation",
+    "steps": [
+      "Learn camera settings",
+      "Practice composition",
+      "Create a photo series"
+    ],
+    "id": "OPP-059"
+  },
+  {
+    "title": "Film Making",
+    "tags": [
+      "video",
+      "writing",
+      "creativity",
+      "communication"
+    ],
+    "strength": "Narrative direction",
+    "steps": [
+      "Write a short script",
+      "Plan camera shots",
+      "Produce a short film"
+    ],
+    "id": "OPP-060"
+  },
+  {
+    "title": "Music Production",
+    "tags": [
+      "music",
+      "technology",
+      "creativity"
+    ],
+    "strength": "Auditory creativity",
+    "steps": [
+      "Learn audio software",
+      "Create a melody",
+      "Produce an original track"
+    ],
+    "id": "OPP-061"
+  },
+  {
+    "title": "Fashion Design",
+    "tags": [
+      "drawing",
+      "design",
+      "creativity",
+      "business"
+    ],
+    "strength": "Aesthetic innovation",
+    "steps": [
+      "Study fabrics",
+      "Sketch clothing concepts",
+      "Create a sample collection"
+    ],
+    "id": "OPP-062"
+  },
+  {
+    "title": "Interior Design",
+    "tags": [
+      "drawing",
+      "design",
+      "creativity",
+      "architecture"
+    ],
+    "strength": "Spatial planning",
+    "steps": [
+      "Study room layouts",
+      "Create a mood board",
+      "Design a room"
+    ],
+    "id": "OPP-063"
+  },
+  {
+    "title": "Industrial Design",
+    "tags": [
+      "design",
+      "engineering",
+      "drawing"
+    ],
+    "strength": "Functional creativity",
+    "steps": [
+      "Research everyday products",
+      "Sketch improvements",
+      "Create a prototype"
+    ],
+    "id": "OPP-064"
+  },
+  {
+    "title": "Digital Illustration",
+    "tags": [
+      "drawing",
+      "creativity",
+      "design"
+    ],
+    "strength": "Visual imagination",
+    "steps": [
+      "Learn digital drawing tools",
+      "Practice illustration",
+      "Build an artwork portfolio"
+    ],
+    "id": "OPP-065"
+  },
+  {
+    "title": "Biotechnology",
+    "tags": [
+      "biology",
+      "science",
+      "research"
+    ],
+    "strength": "Biological investigation",
+    "steps": [
+      "Study genetics",
+      "Explore biotechnology applications",
+      "Prepare a research review"
+    ],
+    "id": "OPP-066"
+  },
+  {
+    "title": "Bioinformatics",
+    "tags": [
+      "biology",
+      "coding",
+      "statistics",
+      "research"
+    ],
+    "strength": "Computational biology",
+    "steps": [
+      "Learn Python",
+      "Explore public biological datasets",
+      "Analyze sample sequences"
+    ],
+    "id": "OPP-067"
+  },
+  {
+    "title": "Astronomy",
+    "tags": [
+      "science",
+      "math",
+      "physics",
+      "curiosity"
+    ],
+    "strength": "Scientific curiosity",
+    "steps": [
+      "Study celestial objects",
+      "Record sky observations",
+      "Analyze astronomical data"
+    ],
+    "id": "OPP-068"
+  },
+  {
+    "title": "Physics Research",
+    "tags": [
+      "physics",
+      "math",
+      "science",
+      "research"
+    ],
+    "strength": "Abstract reasoning",
+    "steps": [
+      "Study physical principles",
+      "Design a safe experiment",
+      "Analyze results"
+    ],
+    "id": "OPP-069"
+  },
+  {
+    "title": "Chemistry Research",
+    "tags": [
+      "chemistry",
+      "science",
+      "research"
+    ],
+    "strength": "Experimental reasoning",
+    "steps": [
+      "Study chemical principles",
+      "Review published experiments",
+      "Prepare a literature report"
+    ],
+    "id": "OPP-070"
+  },
+  {
+    "title": "Psychology Research",
+    "tags": [
+      "psychology",
+      "research",
+      "statistics"
+    ],
+    "strength": "Behavioral insight",
+    "steps": [
+      "Study psychology fundamentals",
+      "Review research methods",
+      "Analyze an anonymized dataset"
+    ],
+    "id": "OPP-071"
+  },
+  {
+    "title": "Food Science",
+    "tags": [
+      "food",
+      "chemistry",
+      "biology",
+      "science"
+    ],
+    "strength": "Applied experimentation",
+    "steps": [
+      "Study food properties",
+      "Explore preservation methods",
+      "Compare food quality factors"
+    ],
+    "id": "OPP-072"
+  },
+  {
+    "title": "Geospatial Analysis",
+    "tags": [
+      "geography",
+      "technology",
+      "analysis",
+      "environment"
+    ],
+    "strength": "Spatial reasoning",
+    "steps": [
+      "Learn QGIS",
+      "Explore public map data",
+      "Create a thematic map"
+    ],
+    "id": "OPP-073"
+  },
+  {
+    "title": "Public Health",
+    "tags": [
+      "health",
+      "helping",
+      "research",
+      "statistics"
+    ],
+    "strength": "Community health awareness",
+    "steps": [
+      "Study public health concepts",
+      "Analyze public data",
+      "Design an awareness campaign"
+    ],
+    "id": "OPP-074"
+  },
+  {
+    "title": "Healthcare Informatics",
+    "tags": [
+      "health",
+      "technology",
+      "databases",
+      "analysis"
+    ],
+    "strength": "Health systems thinking",
+    "steps": [
+      "Study healthcare information systems",
+      "Explore synthetic health data",
+      "Design a sample dashboard"
+    ],
+    "id": "OPP-075"
+  },
+  {
+    "title": "Medical Device Design",
+    "tags": [
+      "health",
+      "engineering",
+      "electronics",
+      "design"
+    ],
+    "strength": "Human-centered engineering",
+    "steps": [
+      "Research device requirements",
+      "Sketch a nonclinical concept",
+      "Build a safe demonstration"
+    ],
+    "id": "OPP-076"
+  },
+  {
+    "title": "Nutrition Education",
+    "tags": [
+      "health",
+      "food",
+      "biology",
+      "teaching"
+    ],
+    "strength": "Health communication",
+    "steps": [
+      "Study nutrition fundamentals",
+      "Review public dietary guidelines",
+      "Create educational materials"
+    ],
+    "id": "OPP-077"
+  },
+  {
+    "title": "Sports Analytics",
+    "tags": [
+      "sports",
+      "statistics",
+      "math",
+      "analysis"
+    ],
+    "strength": "Performance analysis",
+    "steps": [
+      "Collect public sports data",
+      "Calculate performance metrics",
+      "Build a dashboard"
+    ],
+    "id": "OPP-078"
+  },
+  {
+    "title": "Fitness Technology",
+    "tags": [
+      "fitness",
+      "health",
+      "technology",
+      "coding"
+    ],
+    "strength": "Wellness innovation",
+    "steps": [
+      "Study activity tracking",
+      "Design a fitness interface",
+      "Build a sample tracker"
+    ],
+    "id": "OPP-079"
+  },
+  {
+    "title": "Mental Health Technology",
+    "tags": [
+      "psychology",
+      "health",
+      "technology",
+      "helping"
+    ],
+    "strength": "Supportive design",
+    "steps": [
+      "Study digital wellbeing",
+      "Research privacy requirements",
+      "Design a nonclinical support tool"
+    ],
+    "id": "OPP-080"
+  },
+  {
+    "title": "Health Education",
+    "tags": [
+      "health",
+      "teaching",
+      "communication",
+      "helping"
+    ],
+    "strength": "Educational communication",
+    "steps": [
+      "Choose a health topic",
+      "Review reliable information",
+      "Create an awareness resource"
+    ],
+    "id": "OPP-081"
+  },
+  {
+    "title": "Online Course Development",
+    "tags": [
+      "teaching",
+      "writing",
+      "technology"
+    ],
+    "strength": "Instructional organization",
+    "steps": [
+      "Choose a topic",
+      "Plan course modules",
+      "Create a sample lesson"
+    ],
+    "id": "OPP-082"
+  },
+  {
+    "title": "STEM Education",
+    "tags": [
+      "science",
+      "math",
+      "teaching",
+      "engineering"
+    ],
+    "strength": "Conceptual explanation",
+    "steps": [
+      "Choose a STEM concept",
+      "Design an activity",
+      "Prepare a teaching demonstration"
+    ],
+    "id": "OPP-083"
+  },
+  {
+    "title": "Language Teaching",
+    "tags": [
+      "languages",
+      "teaching",
+      "communication"
+    ],
+    "strength": "Language instruction",
+    "steps": [
+      "Choose a language topic",
+      "Create exercises",
+      "Develop a practice lesson"
+    ],
+    "id": "OPP-084"
+  },
+  {
+    "title": "Educational Content Creation",
+    "tags": [
+      "teaching",
+      "video",
+      "writing",
+      "creativity"
+    ],
+    "strength": "Creative instruction",
+    "steps": [
+      "Select a learning topic",
+      "Write a script",
+      "Produce an educational video"
+    ],
+    "id": "OPP-085"
+  },
+  {
+    "title": "Career Guidance Technology",
+    "tags": [
+      "helping",
+      "psychology",
+      "technology",
+      "communication"
+    ],
+    "strength": "Exploratory guidance",
+    "steps": [
+      "Research career information",
+      "Design an interest questionnaire",
+      "Prototype a guidance tool"
+    ],
+    "id": "OPP-086"
+  },
+  {
+    "title": "Mechanical Engineering",
+    "tags": [
+      "engineering",
+      "physics",
+      "math",
+      "design"
+    ],
+    "strength": "Mechanical reasoning",
+    "steps": [
+      "Study mechanics",
+      "Learn CAD",
+      "Design a simple mechanism"
+    ],
+    "id": "OPP-087"
+  },
+  {
+    "title": "Civil Engineering",
+    "tags": [
+      "engineering",
+      "architecture",
+      "math",
+      "physics"
+    ],
+    "strength": "Structural reasoning",
+    "steps": [
+      "Study structural concepts",
+      "Explore CAD",
+      "Create a conceptual structure model"
+    ],
+    "id": "OPP-088"
+  },
+  {
+    "title": "Electrical Engineering",
+    "tags": [
+      "electronics",
+      "engineering",
+      "physics",
+      "math"
+    ],
+    "strength": "Circuit reasoning",
+    "steps": [
+      "Study electrical principles",
+      "Simulate circuits",
+      "Build a low-voltage prototype"
+    ],
+    "id": "OPP-089"
+  },
+  {
+    "title": "Embedded Systems",
+    "tags": [
+      "electronics",
+      "coding",
+      "engineering"
+    ],
+    "strength": "Hardware software integration",
+    "steps": [
+      "Learn microcontrollers",
+      "Write firmware",
+      "Connect a sensor"
+    ],
+    "id": "OPP-090"
+  },
+  {
+    "title": "Renewable Energy Engineering",
+    "tags": [
+      "environment",
+      "engineering",
+      "physics",
+      "electronics"
+    ],
+    "strength": "Sustainable systems thinking",
+    "steps": [
+      "Study renewable energy",
+      "Compare energy technologies",
+      "Model a small solar system"
+    ],
+    "id": "OPP-091"
+  },
+  {
+    "title": "Urban Planning",
+    "tags": [
+      "architecture",
+      "geography",
+      "environment",
+      "design"
+    ],
+    "strength": "Community spatial planning",
+    "steps": [
+      "Study urban layouts",
+      "Map neighborhood needs",
+      "Propose a planning concept"
+    ],
+    "id": "OPP-092"
+  },
+  {
+    "title": "Conservation Technology",
+    "tags": [
+      "nature",
+      "environment",
+      "technology",
+      "biology"
+    ],
+    "strength": "Ecological innovation",
+    "steps": [
+      "Study conservation challenges",
+      "Explore monitoring tools",
+      "Design a wildlife monitoring concept"
+    ],
+    "id": "OPP-093"
+  },
+  {
+    "title": "Waste Management Innovation",
+    "tags": [
+      "environment",
+      "engineering",
+      "business",
+      "science"
+    ],
+    "strength": "Circular economy thinking",
+    "steps": [
+      "Study waste streams",
+      "Explore recycling methods",
+      "Design a waste reduction proposal"
+    ],
+    "id": "OPP-094"
+  },
+  {
+    "title": "Climate Data Analysis",
+    "tags": [
+      "environment",
+      "statistics",
+      "coding",
+      "science"
+    ],
+    "strength": "Environmental analysis",
+    "steps": [
+      "Find public climate data",
+      "Analyze historical patterns",
+      "Visualize trends"
+    ],
+    "id": "OPP-095"
+  },
+  {
+    "title": "Water Resource Management",
+    "tags": [
+      "environment",
+      "science",
+      "engineering",
+      "geography"
+    ],
+    "strength": "Resource stewardship",
+    "steps": [
+      "Study water systems",
+      "Analyze public water data",
+      "Propose conservation measures"
+    ],
+    "id": "OPP-096"
+  },
+  {
+    "title": "Journalism",
+    "tags": [
+      "writing",
+      "research",
+      "communication",
+      "curiosity"
+    ],
+    "strength": "Investigative storytelling",
+    "steps": [
+      "Study reporting ethics",
+      "Research a topic",
+      "Write a sourced article"
+    ],
+    "id": "OPP-097"
+  },
+  {
+    "title": "Podcast Production",
+    "tags": [
+      "communication",
+      "music",
+      "writing",
+      "technology"
+    ],
+    "strength": "Audio storytelling",
+    "steps": [
+      "Choose a podcast theme",
+      "Write an episode outline",
+      "Record and edit a pilot"
+    ],
+    "id": "OPP-098"
+  },
+  {
+    "title": "Public Relations",
+    "tags": [
+      "communication",
+      "writing",
+      "marketing",
+      "business"
+    ],
+    "strength": "Reputation communication",
+    "steps": [
+      "Study PR campaigns",
+      "Draft a press release",
+      "Create a communication plan"
+    ],
+    "id": "OPP-099"
+  },
+  {
+    "title": "Translation and Localization",
+    "tags": [
+      "languages",
+      "writing",
+      "communication",
+      "technology"
+    ],
+    "strength": "Cross-cultural communication",
+    "steps": [
+      "Practice translation",
+      "Study localization principles",
+      "Localize a sample webpage"
+    ],
+    "id": "OPP-100"
+  }
+]
