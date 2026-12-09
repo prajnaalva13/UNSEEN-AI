@@ -780,3 +780,81 @@
         animation: none;
     }
 }
+
+/* SAFE MARKDOWN FORMATTING */
+
+.formatted-message {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.formatted-message p {
+    margin: 0 0 10px;
+}
+
+.formatted-message h3,
+.formatted-message h4,
+.formatted-message h5,
+.formatted-message h6 {
+    color: inherit;
+    font-size: 1.08em;
+    line-height: 1.5;
+    margin: 16px 0 8px;
+}
+
+.formatted-message ul,
+.formatted-message ol {
+    padding-left: 22px;
+    margin: 8px 0 14px;
+}
+
+.formatted-message ul {
+    list-style: disc;
+}
+
+.formatted-message ol {
+    list-style: decimal;
+}
+
+.formatted-message li {
+    margin-bottom: 6px;
+}
+
+.formatted-message strong {
+    font-weight: 700;
+}
+
+.formatted-message hr {
+    border: 0;
+    border-top: 1px solid currentColor;
+    opacity: .2;
+    margin: 16px 0;
+}
+
+.formatted-message code {
+    font-family: monospace;
+    background: rgba(128, 128, 128, .12);
+    padding: 2px 5px;
+    border-radius: 4px;
+}
+
+.formatted-message pre {
+    padding: 12px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    background: rgba(128, 128, 128, .08);
+    border-radius: 8px;
+}
+
+.formatted-message pre code {
+    padding: 0;
+    background: transparent;
+}
+
+.formatted-message > :first-child {
+    margin-top: 0;
+}
+
+.formatted-message > :last-child {
+    margin-bottom: 0;
+}

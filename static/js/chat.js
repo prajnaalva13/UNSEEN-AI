@@ -11,6 +11,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     const mobile = window.matchMedia("(max-width: 760px)");
 
     const store = window.UnseenHistory;
+    const approvedConversations = new Set();
 
     function setSidebar(hidden) {
         layout.classList.toggle("sidebar-hidden", hidden);
@@ -140,9 +141,21 @@ document.addEventListener("DOMContentLoaded", async () => {
             name.textContent =
                 message.role === "user" ? "You" : "UNSEEN AI";
 
-            const text = document.createElement("p");
+            const text = document.createElement(
+                message.role === "assistant" ? "div" : "p"
+            );
+
             text.className = "message-text";
-            text.textContent = message.content;
+
+            if (
+                message.role === "assistant" &&
+                window.UnseenMarkdown
+            ) {
+                text.classList.add("formatted-message");
+                window.UnseenMarkdown.render(text, message.content);
+            } else {
+                text.textContent = message.content;
+            }
 
             bubble.append(name, text);
             element.append(avatar, bubble);
@@ -271,6 +284,39 @@ document.addEventListener("DOMContentLoaded", async () => {
             return;
         }
 
+        const externalAI =
+            document.body.dataset.externalAi === "true";
+
+        const activeConversation = store.getActive();
+        const approvedId = typeof activeConversation === "string"
+            ? activeConversation
+            : activeConversation?.id;
+
+        let externalConsent = false;
+
+        if (externalAI) {
+            externalConsent = Boolean(
+                approvedId && approvedConversations.has(approvedId)
+            );
+
+            if (!externalConsent) {
+                externalConsent = window.confirm(
+                    "For this conversation, your messages and recent " +
+                    "conversation history will be sent to Google Gemini " +
+                    "to generate responses. Avoid sharing passwords or " +
+                    "sensitive personal information. " +
+                    "Do you agree to continue?"
+                );
+            }
+
+            if (!externalConsent) {
+                showChatError(
+                    "Message not sent. External AI permission was declined."
+                );
+                return;
+            }
+        }
+
         setProcessing(true);
 
         const controller = new AbortController();
@@ -306,12 +352,18 @@ document.addEventListener("DOMContentLoaded", async () => {
                 body: JSON.stringify({
                     conversation_id: conversationId,
                     message: message,
-                    history: []
+                    history: [],
+                    external_ai_consent: externalConsent
                 }),
                 signal: controller.signal
             });
 
             const result = await response.json();
+
+            if (response.ok && result.success && externalAI && externalConsent) {
+                approvedConversations.add(conversationId);
+            }
+
 
             if (!response.ok || !result.success) {
                 throw new Error(

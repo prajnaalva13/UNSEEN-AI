@@ -19,6 +19,20 @@ def create_app(test_config=None):
     if not app.config.get("SECRET_KEY"):
         raise RuntimeError("SECRET_KEY is not configured.")
 
+
+    if (
+        app.config.get("APP_MODE") == "live"
+        and app.config.get("ENABLE_MEMBER1_ENGINE")
+        and app.config.get("CONVERSATION_ENGINE_CALLABLE") is None
+    ):
+        from backend.integration.member1_adapter import (
+            create_conversation_adapter,
+        )
+
+        app.config["CONVERSATION_ENGINE_CALLABLE"] = (
+            create_conversation_adapter(mode="gemini")
+        )
+
     from backend.request_security import register_request_security
 
     register_request_security(app)

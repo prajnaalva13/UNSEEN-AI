@@ -14,13 +14,14 @@
     <script src="{{ url_for('static', filename='js/databaseService.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/persistentHistory.js') }}" defer></script>
 
+    <script defer src="{{ url_for('static', filename='js/markdownRenderer.js') }}"></script>
     <script defer src="{{ url_for('static', filename='js/chat.js') }}"></script>
 <script src="{{ url_for('static', filename='js/theme.js') }}"></script>
 
     <script src="{{ url_for('static', filename='js/discoveryNavigation.js') }}" defer></script>
 </head>
 
-<body class="chat-page">
+<body class="chat-page" data-external-ai="{{ 'true' if external_ai_enabled else 'false' }}">
 
 <div class="chat-layout">
 
@@ -90,7 +91,13 @@
 
             <div class="online-status">
                 <span class="status-dot"></span>
-                Mock AI mode
+                {% if external_ai_enabled %}
+                    Gemini AI mode
+                {% elif app_mode == "live" %}
+                    Live AI mode
+                {% else %}
+                    Mock AI mode
+                {% endif %}
             </div>
         </header>
 

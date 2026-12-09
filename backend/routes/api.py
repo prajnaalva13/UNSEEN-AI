@@ -150,6 +150,15 @@ def chat_message():
                         "Conversation engine is not configured."
                     )
 
+                if (
+                    current_app.config.get("ENABLE_MEMBER1_ENGINE")
+                    and payload.get("external_ai_consent") is not True
+                ):
+                    return jsonify(error_response(
+                        "AI_CONSENT_REQUIRED",
+                        "Permission is required before sending conversation data to Google Gemini."
+                    )), 403
+
                 result = process_live_chat(
                     conversation_id,
                     message.strip(),

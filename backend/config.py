@@ -34,3 +34,7 @@ class Config:
     ENABLE_HSTS = (
         os.getenv("ENABLE_HSTS", "0") == "1"
     )
+
+    ENABLE_MEMBER1_ENGINE = (
+        os.getenv("ENABLE_MEMBER1_ENGINE", "0") == "1"
+    )
