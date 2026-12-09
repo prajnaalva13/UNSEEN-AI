@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090714">
+
+    <title>UNSEEN AI | Discovery Workspace</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/chat.css') }}">
+
+    <script defer src="{{ url_for('static', filename='js/conversationHistory.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/databaseService.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/persistentHistory.js') }}" defer></script>
+
+    <script defer src="{{ url_for('static', filename='js/markdownRenderer.js') }}"></script>
+    <script defer src="{{ url_for('static', filename='js/chat.js') }}"></script>
+<script src="{{ url_for('static', filename='js/theme.js') }}"></script>
+
+    <script src="{{ url_for('static', filename='js/discoveryNavigation.js') }}" defer></script>
+</head>
+
+<body class="chat-page" data-external-ai="{{ 'true' if external_ai_enabled else 'false' }}">
+
+<div class="chat-layout">
+
+    <aside class="chat-sidebar" id="chat-sidebar">
+
+        <a href="/" class="chat-brand">
+            <span class="brand-orb"></span>
+            UNSEEN <span>AI</span>
+        </a>
+
+        <button class="new-chat-button" id="new-chat">
+            + New discovery
+        </button>
+
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <nav class="workspace-navigation">
+            <a href="/chat" class="workspace-link active">
+                &#9678; AI Conversation
+            </a>
+
+            <a class="workspace-link" href="/discoveries" data-discovery-navigation="discoveries">
+                &#10022; My Discoveries
+            </a>
+
+            <a class="workspace-link" href="/discoveries#action-roadmap" data-discovery-navigation="roadmap">
+                &#8599; Action Roadmap
+            </a>
+        </nav>
+
+        <div class="sidebar-label">RECENT CONVERSATIONS</div>
+
+        <div class="conversation-history" id="conversation-history">
+            <p>No conversations yet.</p>
+            <small>Your discovery journey begins here.</small>
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="profile-avatar">U</div>
+            <div>
+                <strong>Explorer</strong>
+                <small>Discovery workspace</small>
+            </div>
+        </div>
+
+    </aside>
+
+    <main class="chat-main">
+
+        <header class="chat-header">
+            <div class="chat-header-left">
+
+                <button id="sidebar-toggle"
+                        class="sidebar-toggle"
+                        aria-label="Toggle sidebar"
+                        aria-controls="chat-sidebar"
+                        aria-expanded="true">
+                    &#9776;
+                </button>
+
+                <div>
+                    <strong>AI Discovery</strong>
+                    <small>Beyond the obvious</small>
+                </div>
+
+            </div>
+
+            <div class="online-status">
+                <span class="status-dot"></span>
+                {% if external_ai_enabled %}
+                    Gemini AI mode
+                {% elif app_mode == "live" %}
+                    Live AI mode
+                {% else %}
+                    Mock AI mode
+                {% endif %}
+            </div>
+        </header>
+
+        <section class="chat-content" id="chat-content">
+
+            <div class="welcome-screen" id="welcome-screen">
+
+                <div class="assistant-visual">
+                    <div class="assistant-orbit orbit-one"></div>
+                    <div class="assistant-orbit orbit-two"></div>
+                    <div class="assistant-orb"></div>
+                </div>
+
+                <div class="welcome-label">
+                    YOUR POTENTIAL. REIMAGINED.
+                </div>
+
+                <h1>What makes you, <span>you?</span></h1>
+
+                <p class="welcome-description">
+                    Every conversation opens a new possibility.
+                    Let's explore what remains undiscovered.
+                </p>
+
+
+<section class="unseen-worlds">
+    <div class="worlds-heading">
+        <span>UNSEEN WORLDS</span>
+        <h2>Every choice reveals a clue.</h2>
+        <p>Choose an optional adventure or continue chatting normally.</p>
+    </div>
+    <div class="world-grid">
+<button type="button" class="world-card world-city" data-world-prompt="Start an adventure in the City of Secrets."><strong>City of Secrets</strong><small>Mystery and innovation</small></button>
+<button type="button" class="world-card world-library" data-world-prompt="Start an adventure in the Infinite Library."><strong>The Infinite Library</strong><small>Knowledge and storytelling</small></button>
+<button type="button" class="world-card world-space" data-world-prompt="Start an adventure in the Lost Space Station."><strong>The Lost Space Station</strong><small>Technology and teamwork</small></button>
+<button type="button" class="world-card world-lab" data-world-prompt="Start an adventure in the Impossible Laboratory."><strong>The Impossible Laboratory</strong><small>Creativity and invention</small></button>
+<button type="button" class="world-card world-forest" data-world-prompt="Start an adventure in the Forest of Choices."><strong>The Forest of Choices</strong><small>Empathy and decisions</small></button>
+<button type="button" class="world-card world-dream" data-world-prompt="Start an adventure in the Unwritten World."><strong>The Unwritten World</strong><small>Imagination and possibilities</small></button>
+    </div>
+</section>
+
+<div class="starter-grid">
+
+                    <button class="starter-card">
+                        <span>&#10022;</span>
+                        <strong>Discover my hidden strengths</strong>
+                        <small>Explore abilities you may have overlooked.</small>
+                    </button>
+
+                    <button class="starter-card">
+                        <span>&#8599;</span>
+                        <strong>Explore new career paths</strong>
+                        <small>Find possibilities beyond familiar choices.</small>
+                    </button>
+
+                    <button class="starter-card">
+                        <span>&#9678;</span>
+                        <strong>Connect my interests</strong>
+                        <small>Discover unexpected connections.</small>
+                    </button>
+
+                    <button class="starter-card">
+                        <span>&#10023;</span>
+                        <strong>Find a unique project idea</strong>
+                        <small>Transform your curiosity into creativity.</small>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="messages-container"
+                 id="messages-container"
+                 aria-live="polite">
+            </div>
+
+        </section>
+
+        <section class="composer-section">
+
+            <form class="message-composer" id="message-form">
+
+                <textarea
+                    id="message-input"
+                    rows="2"
+                    maxlength="4000"
+                    aria-label="Your message"
+                    placeholder="Tell me something about yourself..."></textarea>
+
+                <div class="composer-actions">
+
+                    <span class="composer-hint">
+                        Enter to send | Shift + Enter for new line
+                    </span>
+
+                    <button type="submit"
+                            class="send-button"
+                            id="send-button"
+                            aria-label="Send message">
+                        &#8593;
+                    </button>
+
+                </div>
+
+            </form>
+
+            <p class="chat-disclaimer">
+                UNSEEN AI explores possibilities, not predetermined answers.
+            </p>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

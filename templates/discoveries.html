@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Discoveries | UNSEEN AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/main.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/discoveries.css') }}">
+
+    <script src="{{ url_for('static', filename='js/theme.js') }}"
+            defer></script>
+    <script src="{{ url_for('static', filename='js/discoveries.js') }}"
+            defer></script>
+    <script src="{{ url_for('static', filename='js/opportunities.js') }}"
+            defer></script>
+    <script src="{{ url_for('static', filename='js/connections.js') }}"
+            defer></script>
+    <script src="{{ url_for('static', filename='js/roadmap.js') }}"
+            defer></script>
+    <script src="{{ url_for('static', filename='js/databaseService.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/discoveryNavigation.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/discoverySelection.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/discoveryAPI.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/persistentDiscoveries.js') }}" defer></script>
+
+    <script src="{{ url_for('static', filename='js/persistentRoadmap.js') }}" defer></script>
+</head>
+
+<body class="discovery-page">
+
+    <span id="discovery-app-mode" hidden>{{ config.get('APP_MODE', 'mock') }}</span>
+    <span id="discovery-processing-mode" hidden>{{ config.get('DISCOVERY_PROCESSING_MODE', 'unknown') }}</span>
+
+    <div class="discovery-layout">
+
+        <aside class="discovery-sidebar">
+
+            <a class="discovery-brand" href="/">
+                UNSEEN <span>AI</span>
+            </a>
+
+            <p class="navigation-label">WORKSPACE</p>
+
+            <nav class="discovery-navigation">
+
+                <a href="/">Home</a>
+
+                <a href="/chat">AI Conversation</a>
+
+                <a href="/discoveries"
+                   class="active"
+                   aria-current="page">
+                    My Discoveries
+                </a>
+
+                <a href="#action-roadmap">
+                    Action Roadmap
+                </a>
+
+            </nav>
+
+            <div class="sidebar-note">
+                Discover possibilities you never knew existed.
+            </div>
+
+        </aside>
+
+        <main class="discovery-main">
+
+            <header class="discovery-header">
+
+                <div>
+                    <p class="discovery-eyebrow">
+                        YOUR PERSONAL DISCOVERY SPACE
+                    </p>
+
+                    <h1>My Discoveries</h1>
+
+                    <p class="discovery-subtitle">
+                        Explore your potential, connect your interests
+                        and discover new possibilities.
+                    </p>
+                </div>
+
+                <a href="/chat" class="discovery-button">
+                    Continue Conversation
+                </a>
+
+            </header>
+
+            <section class="discovery-notice" role="status">
+
+                <strong>Your discovery journey begins here.</strong>
+
+                <p>
+                    Continue your conversation to help UNSEEN AI
+                    understand your interests and experiences.
+                    {% if config.get('APP_MODE') == 'live' and config.get('DISCOVERY_PROCESSING_MODE') == 'local' %}
+                    Discover personalized possibilities using our local
+                    knowledge-based recommendation engine.
+                    Generating discoveries does not send your conversation
+                    to Gemini.
+                    {% elif config.get('APP_MODE') == 'live' %}
+                    Generate personalized insights from your selected
+                    conversation. Conversation content may be processed
+                    by an external AI provider. Avoid sharing sensitive
+                    personal information.
+                    {% else %}
+                    Generate preliminary rule-based insights
+                    from your selected conversation.
+                    {% endif %}
+                </p>
+
+            </section>
+
+            <section class="preview-controls">
+
+                <button type="button"
+                        class="discovery-button"
+                        id="load-discovery-preview">
+                    View Example Discoveries
+                </button>
+
+                <p id="discovery-preview-status"
+                   role="status"
+                   aria-live="polite">
+                    Preview illustrative discovery results.
+                </p>
+
+            </section>
+
+
+        <section class="discovery-card" id="discovery-conversation-panel">
+
+            <h2>Select a conversation</h2>
+
+            <p>
+                Choose the conversation whose discoveries
+                you want to explore.
+            </p>
+
+            <label for="discovery-conversation-select">
+                Your conversations
+            </label>
+
+            <select id="discovery-conversation-select" disabled>
+                <option value="">Loading conversations...</option>
+            </select>
+
+            <p id="discovery-conversation-status"
+               role="status"
+               aria-live="polite"></p>
+
+            <a href="/chat">Continue your conversation</a>
+
+        </section>
+
+<div class="discovery-grid">
+
+                <section class="discovery-card"
+                         id="hidden-strengths">
+
+                    <span class="card-index">01</span>
+
+                    <h2>Hidden Strengths</h2>
+
+                    <p>
+                        Explore potential abilities and strengths
+                        that you may not have recognized.
+                    </p>
+
+                    <div id="strengths-results">
+                        <div class="discovery-empty">
+                            No discoveries yet.
+                        </div>
+                    </div>
+
+                </section>
+
+                <section class="discovery-card"
+                         id="interests">
+
+                    <span class="card-index">02</span>
+
+                    <h2>Your Interests</h2>
+
+                    <p>
+                        Understand the activities and topics
+                        that naturally attract your attention.
+                    </p>
+
+                    <div id="interests-results">
+                        <div class="discovery-empty">
+                            No interests discovered yet.
+                        </div>
+                    </div>
+
+                </section>
+
+                <section class="discovery-card"
+                         id="opportunities">
+
+                    <span class="card-index">03</span>
+
+                    <h2>New Opportunities</h2>
+
+                    <p>
+                        Explore possible careers, projects,
+                        learning paths and business ideas.
+                    </p>
+
+                    <div class="opportunity-filters"
+                         role="group"
+                         aria-label="Filter opportunities">
+
+                        <button type="button"
+                                class="opportunity-filter active"
+                                data-category="all"
+                                aria-pressed="true">
+                            All
+                        </button>
+
+                        <button type="button"
+                                class="opportunity-filter"
+                                data-category="career"
+                                aria-pressed="false">
+                            Career
+                        </button>
+
+                        <button type="button"
+                                class="opportunity-filter"
+                                data-category="project"
+                                aria-pressed="false">
+                            Projects
+                        </button>
+
+                        <button type="button"
+                                class="opportunity-filter"
+                                data-category="learning"
+                                aria-pressed="false">
+                            Learning
+                        </button>
+
+                        <button type="button"
+                                class="opportunity-filter"
+                                data-category="business"
+                                aria-pressed="false">
+                            Business
+                        </button>
+
+                    </div>
+
+                    <div id="opportunities-results"
+                         aria-live="polite">
+
+                        <div class="discovery-empty">
+                            No opportunities generated yet.
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <section class="discovery-card"
+                         id="unexpected-connections">
+
+                    <span class="card-index">04</span>
+
+                    <h2>Unexpected Connections</h2>
+
+                    <p>
+                        Discover meaningful connections between
+                        seemingly unrelated interests.
+                    </p>
+
+                    <div id="connections-results"
+                         aria-live="polite">
+
+                        <div class="discovery-empty">
+                            No connections discovered yet.
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+            <section class="discovery-card roadmap-card"
+                     id="action-roadmap">
+
+                <span class="card-index">05</span>
+
+                <h2>Your Action Roadmap</h2>
+
+                <p>
+                    Turn your discoveries into practical,
+                    achievable next steps.
+                </p>
+
+
+                    <div id="roadmap-controls" hidden>
+
+                        <div class="roadmap-progress-header">
+
+                            <strong>Roadmap progress</strong>
+
+                            <span id="roadmap-progress-label"
+                                  role="status"
+                                  aria-live="polite">
+                                0 tasks completed
+                            </span>
+
+                        </div>
+
+                        <progress id="roadmap-progress"
+                                  aria-label="Roadmap completion"
+                                  max="100"
+                                  value="0">
+                        </progress>
+
+                        <p class="roadmap-progress-note">
+                            Your roadmap progress is saved with
+                            your selected conversation.
+                        </p>
+
+                        <button type="button"
+                                id="reset-roadmap-progress">
+                            Reset progress
+                        </button>
+
+                    </div>
+
+
+        <p id="roadmap-save-status"
+           role="status"
+           aria-live="polite">
+            Select a conversation with saved discoveries.
+        </p>
+<div id="roadmap-results">
+
+                        <div class="discovery-empty">
+                            Your personalized roadmap will appear here.
+                        </div>
+
+                    </div>
+
+
+            </section>
+
+            <footer class="discovery-footer">
+                Personalized discoveries are exploratory suggestions,
+                not definitive assessments of your abilities.
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

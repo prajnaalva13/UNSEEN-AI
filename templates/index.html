@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090714">
+    <title>UNSEEN AI | Beyond the Obvious</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <script defer src="{{ url_for('static', filename='js/landing.js') }}"></script>
+<script src="{{ url_for('static', filename='js/theme.js') }}"></script>
+</head>
+
+<body>
+
+    <div class="ambient-glow"></div>
+    <div class="grid-background"></div>
+
+    <header class="navigation">
+        <a href="/" class="brand">
+            <span class="brand-symbol"></span>
+            <span>UNSEEN<span class="brand-ai"> AI</span></span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="/" class="active">Home</a>
+            <a href="#discover">Discover</a>
+            <a href="#how-it-works">How it works</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="/chat" class="nav-button">
+            Get Started <span>&#8599;</span>
+        </a>
+    </header>
+
+    <main>
+        <section class="hero">
+
+            <div class="eyebrow">
+                <span class="status-dot"></span>
+                THE INTELLIGENCE OF POSSIBILITY
+            </div>
+
+            <h1>
+                Discover possibilities
+                <span>you never knew existed.</span>
+            </h1>
+
+            <p class="hero-description">
+                Uncover hidden strengths, explore unexpected opportunities,
+                and discover a future beyond the obvious.
+            </p>
+
+            <a href="/chat" class="primary-button">
+                Begin Your Discovery <span>&#8594;</span>
+            </a>
+
+            <div class="visual-stage">
+                <div class="background-word" aria-hidden="true">
+                    UNSEEN
+                </div>
+
+                <div class="orb-halo"></div>
+
+                <canvas id="energy-orb" aria-hidden="true"></canvas>
+
+                <div class="orbit-label label-left">
+                    <span class="small-dot"></span>
+                    HIDDEN POTENTIAL
+                </div>
+
+                <div class="orbit-label label-right">
+                    <span class="small-dot"></span>
+                    INFINITE POSSIBILITIES
+                </div>
+
+                <div class="orb-caption">
+                    YOUR POTENTIAL. REIMAGINED.
+                </div>
+            </div>
+
+            <a class="scroll-indicator" href="#discover">
+                <span></span>
+                EXPLORE BEYOND
+            </a>
+
+        </section>
+
+        <section class="discovery-section" id="discover">
+
+            <div class="section-label">01 / DISCOVERY</div>
+
+            <h2>There is more to you.</h2>
+
+            <p class="section-description">
+                Discover connections between who you are
+                and what you could become.
+            </p>
+
+            <div class="feature-grid">
+
+                <article class="feature-card">
+                    <div class="feature-number">01</div>
+                    <div class="feature-icon">&#10022;</div>
+                    <h3>Hidden Strengths</h3>
+                    <p>Explore abilities and interests you may have overlooked.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-number">02</div>
+                    <div class="feature-icon">&#9678;</div>
+                    <h3>New Opportunities</h3>
+                    <p>Discover personalised career, learning and project possibilities.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-number">03</div>
+                    <div class="feature-icon">&#10023;</div>
+                    <h3>Unexpected Connections</h3>
+                    <p>Connect different interests to uncover innovative ideas.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-number">04</div>
+                    <div class="feature-icon">&#8599;</div>
+                    <h3>Action Roadmap</h3>
+                    <p>Turn discovered possibilities into practical next steps.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="information-section" id="how-it-works">
+            <div class="section-label">02 / THE EXPERIENCE</div>
+            <h2>Conversation becomes discovery.</h2>
+
+            <div class="process-grid">
+                <article>
+                    <span>01</span>
+                    <h3>Express yourself</h3>
+                    <p>Share your interests, experiences and curiosity.</p>
+                </article>
+                <article>
+                    <span>02</span>
+                    <h3>Explore connections</h3>
+                    <p>AI asks meaningful questions and explores possibilities.</p>
+                </article>
+                <article>
+                    <span>03</span>
+                    <h3>Discover your direction</h3>
+                    <p>Explore personalised suggestions and practical next steps.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="information-section about-section" id="about">
+            <div class="section-label">03 / OUR VISION</div>
+            <h2>Beyond answers.<br>Beyond the obvious.</h2>
+            <p class="section-description">
+                UNSEEN AI bridges the gap between human potential
+                and unexplored opportunities.
+                Our recommendations are exploratory suggestions,
+                not definitive assessments of talent.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <span>UNSEEN AI</span>
+        <p>Discover possibilities you never knew existed.</p>
+        <span>Prototype / 2026</span>
+    </footer>
+
+</body>
+</html>
