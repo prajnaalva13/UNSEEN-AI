@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.venv/
+*.pyc
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+node_modules/
+.DS_Store
+Thumbs.db
