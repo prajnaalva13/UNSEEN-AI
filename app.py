@@ -94,6 +94,16 @@ def create_app(test_config=None):
             "An unexpected error occurred.",
         )), 500
 
+
+    app.config["DISCOVERY_PROCESSING_MODE"] = "unknown"
+
+    # Register the local Member 2 discovery engine in live mode.
+    if app.config.get("APP_MODE") == "live" and app.config.get("DISCOVERY_ENGINE_CALLABLE") is None:
+        from backend.integration.member2_adapter import create_discovery_adapter
+
+        app.config["DISCOVERY_ENGINE_CALLABLE"] = create_discovery_adapter()
+        app.config["DISCOVERY_PROCESSING_MODE"] = "local"
+
     return app
 
 

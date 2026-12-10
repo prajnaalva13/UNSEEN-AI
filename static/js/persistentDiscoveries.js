@@ -16,6 +16,12 @@ window.UnseenPersistentDiscoveries = (() => {
         )?.textContent.trim() || "mock";
     }
 
+    function localDiscoveryEngine() {
+        return document.getElementById(
+            "discovery-processing-mode"
+        )?.textContent.trim() === "local";
+    }
+
     function liveMode() {
         return applicationMode() === "live";
     }
@@ -143,7 +149,15 @@ window.UnseenPersistentDiscoveries = (() => {
 
         snapshot = value;
 
-        if (result.mode === "local_rule_based") {
+        if (result.mode === "member2_knowledge_matching") {
+
+            setStatus(
+                "Saved personalized knowledge-based discoveries. " +
+                "Generated locally without a Gemini request. " +
+                "These are possibilities to explore, not verified abilities."
+            );
+
+        } else if (result.mode === "local_rule_based") {
 
             setStatus(
                 "Saved personalized rule-based discoveries. " +
@@ -267,7 +281,7 @@ window.UnseenPersistentDiscoveries = (() => {
         const id = selectedId;
         const personalized = liveMode();
 
-        if (personalized && !window.confirm(
+        if (personalized && !localDiscoveryEngine() && !window.confirm(
             "Generate personalized discoveries? Your selected " +
             "conversation may be sent to an external AI provider " +
             "(Google Gemini). Avoid sharing sensitive personal information."
@@ -318,7 +332,17 @@ window.UnseenPersistentDiscoveries = (() => {
                 return;
             }
 
-            if (error.status === 503) {
+            if (error.code === "INSUFFICIENT_DISCOVERY_INPUT") {
+
+                previewAllowed = true;
+
+                setStatus(
+                    "We are just getting to know you! " +
+                    "Continue your conversation. Share more about " +
+                    "what makes you curious. Then try again."
+                );
+
+            } else if (error.status === 503) {
 
                 previewAllowed = false;
 

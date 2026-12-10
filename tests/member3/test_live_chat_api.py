@@ -1,4 +1,4 @@
-﻿import pytest
+import pytest
 
 from app import create_app
 
@@ -24,6 +24,7 @@ def application(tmp_path):
         "SECRET_KEY": "test-secret",
         "DATABASE_PATH": str(tmp_path / "test.db"),
         "APP_MODE": "live",
+        "ENABLE_MEMBER1_ENGINE": False,
         "CONVERSATION_ENGINE_CALLABLE": simulated_engine,
     })
 

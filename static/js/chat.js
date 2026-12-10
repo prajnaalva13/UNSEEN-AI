@@ -11,7 +11,49 @@ document.addEventListener("DOMContentLoaded", async () => {
     const mobile = window.matchMedia("(max-width: 760px)");
 
     const store = window.UnseenHistory;
+    const consentKey = "unseen_ai_gemini_consent_v1";
     const approvedConversations = new Set();
+
+    try {
+        const saved = JSON.parse(
+            sessionStorage.getItem(consentKey) || "[]"
+        );
+
+        if (Array.isArray(saved)) {
+            saved.filter(id => typeof id === "string")
+                .forEach(id => approvedConversations.add(id));
+        }
+    } catch (error) {
+        // Continue with temporary memory if storage is unavailable.
+    }
+
+    function rememberConsent(id) {
+        if (typeof id !== "string" || !id) return;
+
+        approvedConversations.add(id);
+
+        try {
+            sessionStorage.setItem(
+                consentKey,
+                JSON.stringify([...approvedConversations])
+            );
+        } catch (error) {
+            // Temporary memory remains available.
+        }
+    }
+
+    function forgetConsent(id) {
+        approvedConversations.delete(id);
+
+        try {
+            sessionStorage.setItem(
+                consentKey,
+                JSON.stringify([...approvedConversations])
+            );
+        } catch (error) {
+            // Temporary memory has already been updated.
+        }
+    }
 
     function setSidebar(hidden) {
         layout.classList.toggle("sidebar-hidden", hidden);
@@ -96,6 +138,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
                 try {
                     await store.remove(conversation.id);
+                    forgetConsent(conversation.id);
                 } catch (error) {
                     showChatError(error.message);
                     return;
@@ -112,6 +155,34 @@ document.addEventListener("DOMContentLoaded", async () => {
         });
     }
 
+
+    function activeAdventure(history) {
+        let active = false;
+
+        for (const message of history) {
+            if (message.role !== "user") continue;
+
+            const text = message.content.trim().toLowerCase();
+
+            if (/\b(no games|no scenarios|no adventures|no more games|no more scenarios|no more adventures|stop the game|stop the adventure|normal conversation only|just normal conversation|don't want scenarios|don't want games)\b/.test(text) ||
+                /^(?:please\s+)?(?:stop|skip|just answer)\b/.test(text)) {
+                active = false;
+            } else if (
+                /^start an adventure in (?:the )?(city of secrets|infinite library|lost space station|impossible laboratory|forest of choices|unwritten world)[.!?]*$/.test(text) ||
+                /^(start an adventure|i want an adventure|resume adventures|let's play a game|play a game|imagine a scenario|give me a creative scenario)[.!?]*$/.test(text)
+            ) {
+                active = true;
+            } else if (
+                /^(what|why|how|when|where|who|can you|could you|explain|tell me|give me|help me)\b/.test(text) ||
+                text.includes("?")
+            ) {
+                active = false;
+            }
+        }
+
+        return active;
+    }
+
     function renderConversation() {
         const conversation = store.getActive();
 
@@ -124,7 +195,16 @@ document.addEventListener("DOMContentLoaded", async () => {
 
         welcome.hidden = true;
 
-        conversation.messages.forEach(message => {
+        const worldAssets = {
+            "city of secrets": "city",
+            "infinite library": "library",
+            "lost space station": "space",
+            "impossible laboratory": "lab",
+            "forest of choices": "forest",
+            "unwritten world": "dream"
+        };
+
+        conversation.messages.forEach((message, index) => {
             const element = document.createElement("div");
             element.className = `chat-message ${message.role}`;
 
@@ -157,7 +237,97 @@ document.addEventListener("DOMContentLoaded", async () => {
                 text.textContent = message.content;
             }
 
-            bubble.append(name, text);
+            bubble.append(name);
+
+            const previous = conversation.messages[index - 1];
+
+            const worldRequest = previous?.role === "user"
+                ? previous.content.trim().toLowerCase().match(
+                    /^start an adventure in (?:the )?(.+?)[.!?]*$/
+                )
+                : null;
+
+            const world = worldRequest
+                ? worldAssets[worldRequest[1]]
+                : null;
+
+            if (message.role === "assistant" &&
+                world &&
+                Object.values(worldAssets).includes(world)) {
+
+                const image = document.createElement("img");
+                image.className = "scenario-image";
+                image.src = "/static/images/worlds/" + world + ".webp";
+                image.alt = "Illustration of " + worldRequest[1];
+                image.loading = "lazy";
+
+                image.addEventListener("error", () => image.remove());
+
+                bubble.appendChild(image);
+            }
+
+            bubble.appendChild(text);
+
+            if (message.role === "assistant" &&
+                activeAdventure(conversation.messages.slice(0, index)) &&
+                index === conversation.messages.length - 1) {
+
+                const choices = message.content
+                    .split(/\r?\n/)
+                    .map(line => line.match(
+                        /^\s*([1-4])[.)]\s+(.{1,250})$/
+                    ))
+                    .filter(Boolean);
+
+                const valid = choices.length >= 3 &&
+                    choices.length <= 4 &&
+                    choices.every((choice, i) =>
+                        Number(choice[1]) === i + 1
+                    );
+
+                if (valid) {
+                    const scenarioText = message.content
+                        .split(/\r?\n/)
+                        .filter(line => !/^\s*([1-4])[.)]\s+(.{1,250})$/.test(line))
+                        .join("\n")
+                        .trim();
+
+                    if (window.UnseenMarkdown) {
+                        window.UnseenMarkdown.render(text, scenarioText);
+                    } else {
+                        text.textContent = scenarioText;
+                    }
+
+                    const panel = document.createElement("div");
+                    panel.className = "scenario-choices";
+
+                    choices.forEach(choice => {
+                        const button = document.createElement("button");
+                        button.type = "button";
+                        button.className = "scenario-choice";
+                        button.textContent = choice[2];
+                        button.disabled = isProcessing;
+
+                        button.addEventListener("click", () => {
+                            sendMessage(choice[2]);
+                        });
+
+                        panel.appendChild(button);
+                    });
+
+                    const skip = document.createElement("button");
+                    skip.type = "button";
+                    skip.className = "scenario-choice";
+                    skip.textContent = "Skip this adventure";
+                    skip.disabled = isProcessing;
+                    skip.addEventListener("click", () => {
+                        sendMessage("Skip this adventure");
+                    });
+
+                    panel.appendChild(skip);
+                    bubble.appendChild(panel);
+                }
+            }
             element.append(avatar, bubble);
             messages.appendChild(element);
         });
@@ -228,6 +398,13 @@ document.addEventListener("DOMContentLoaded", async () => {
     });
 
 
+    // Optional creative exploration worlds
+    document.querySelectorAll(".world-card").forEach(card => {
+        card.addEventListener("click", () => {
+            sendMessage(card.dataset.worldPrompt);
+        });
+    });
+
     // Manual message input
 
     const form = document.getElementById("message-form");
@@ -247,7 +424,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         newChat.disabled = value;
 
         document.querySelectorAll(
-            ".starter-card, .history-select, .history-delete"
+            ".starter-card, .world-card, .scenario-choice, .history-select, .history-delete"
         ).forEach(button => {
             button.disabled = value;
         });
@@ -309,6 +486,10 @@ document.addEventListener("DOMContentLoaded", async () => {
                 );
             }
 
+            if (externalConsent && approvedId) {
+                rememberConsent(approvedId);
+            }
+
             if (!externalConsent) {
                 showChatError(
                     "Message not sent. External AI permission was declined."
@@ -361,7 +542,7 @@ document.addEventListener("DOMContentLoaded", async () => {
             const result = await response.json();
 
             if (response.ok && result.success && externalAI && externalConsent) {
-                approvedConversations.add(conversationId);
+                rememberConsent(conversationId);
             }
 
 

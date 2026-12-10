@@ -35,6 +35,7 @@
 <body class="discovery-page">
 
     <span id="discovery-app-mode" hidden>{{ config.get('APP_MODE', 'mock') }}</span>
+    <span id="discovery-processing-mode" hidden>{{ config.get('DISCOVERY_PROCESSING_MODE', 'unknown') }}</span>
 
     <div class="discovery-layout">
 
@@ -100,14 +101,19 @@
                 <p>
                     Continue your conversation to help UNSEEN AI
                     understand your interests and experiences.
-                    {% if config.get('APP_MODE') == 'live' %}
+                    {% if config.get('APP_MODE') == 'live' and config.get('DISCOVERY_PROCESSING_MODE') == 'local' %}
+                    Discover personalized possibilities using our local
+                    knowledge-based recommendation engine.
+                    Generating discoveries does not send your conversation
+                    to Gemini.
+                    {% elif config.get('APP_MODE') == 'live' %}
                     Generate personalized insights from your selected
                     conversation. Conversation content may be processed
                     by an external AI provider. Avoid sharing sensitive
                     personal information.
                     {% else %}
-                    Personalized insights will appear here when
-                    the discovery engine is connected.
+                    Generate preliminary rule-based insights
+                    from your selected conversation.
                     {% endif %}
                 </p>
 
@@ -349,7 +355,7 @@
             </section>
 
             <footer class="discovery-footer">
-                AI-generated discoveries are exploratory suggestions,
+                Personalized discoveries are exploratory suggestions,
                 not definitive assessments of your abilities.
             </footer>
 

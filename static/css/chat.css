@@ -858,3 +858,194 @@
 .formatted-message > :last-child {
     margin-bottom: 0;
 }
+
+/* UNSEEN WORLDS: optional creative exploration */
+
+.unseen-worlds {
+    width: 100%;
+    max-width: 850px;
+    margin: 28px auto;
+    text-align: left;
+}
+
+.worlds-heading {
+    margin-bottom: 18px;
+}
+
+.worlds-heading > span {
+    color: #a78bfa;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.worlds-heading h2 {
+    font-size: clamp(20px, 3vw, 28px);
+    margin: 8px 0;
+}
+
+.worlds-heading p {
+    font-size: 13px;
+    opacity: .75;
+}
+
+.world-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.world-card {
+    min-height: 145px;
+    padding: 18px;
+    border: 1px solid rgba(167, 139, 250, .35);
+    border-radius: 16px;
+    color: #fff;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 6px;
+    cursor: pointer;
+    transition: transform .2s, border-color .2s;
+    background-size: cover;
+    background-position: center;
+}
+
+.world-card strong {
+    font-size: 15px;
+}
+
+.world-card small {
+    color: #e9ddff;
+    font-size: 11px;
+}
+
+.world-card:hover:not(:disabled) {
+    transform: translateY(-4px);
+    border-color: #c084fc;
+}
+
+.world-card:focus-visible {
+    outline: 2px solid #c084fc;
+    outline-offset: 3px;
+}
+
+.world-card:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+.world-city {
+    background-image: linear-gradient(145deg, #301064, #100b25);
+}
+
+.world-library {
+    background-image: linear-gradient(145deg, #60401d, #1c102a);
+}
+
+.world-space {
+    background-image: linear-gradient(145deg, #153d78, #100b25);
+}
+
+.world-lab {
+    background-image: linear-gradient(145deg, #701f69, #17102b);
+}
+
+.world-forest {
+    background-image: linear-gradient(145deg, #175c50, #101c2c);
+}
+
+.world-dream {
+    background-image: linear-gradient(145deg, #703b83, #24123d);
+}
+
+@media (max-width: 760px) {
+    .world-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 380px) {
+    .world-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .world-card {
+        transition: none;
+    }
+
+    .world-card:hover:not(:disabled) {
+        transform: none;
+    }
+}
+
+
+/* CINEMATIC WORLD IMAGES */
+.world-city {
+    background-image: linear-gradient(180deg, transparent, rgba(9,7,20,.92)), url('../images/worlds/city.webp');
+}
+.world-library {
+    background-image: linear-gradient(180deg, transparent, rgba(9,7,20,.92)), url('../images/worlds/library.webp');
+}
+.world-space {
+    background-image: linear-gradient(180deg, transparent, rgba(9,7,20,.92)), url('../images/worlds/space.webp');
+}
+.world-lab {
+    background-image: linear-gradient(180deg, transparent, rgba(9,7,20,.92)), url('../images/worlds/lab.webp');
+}
+.world-forest {
+    background-image: linear-gradient(180deg, transparent, rgba(9,7,20,.92)), url('../images/worlds/forest.webp');
+}
+.world-dream {
+    background-image: linear-gradient(180deg, transparent, rgba(9,7,20,.92)), url('../images/worlds/dream.webp');
+}
+
+
+/* UNSEEN VISUAL CONVERSATIONS */
+
+.scenario-image {
+    display: block;
+    width: 100%;
+    max-width: 680px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 16px;
+    margin: 14px 0;
+    border: 1px solid rgba(167,139,250,.35);
+}
+
+.scenario-choices {
+    display: grid;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.scenario-choice {
+    width: 100%;
+    padding: 13px 16px;
+    border: 1px solid rgba(167,139,250,.4);
+    border-radius: 12px;
+    background: rgba(139,92,246,.12);
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.scenario-choice:hover:not(:disabled) {
+    background: rgba(139,92,246,.25);
+    border-color: #a78bfa;
+}
+
+.scenario-choice:focus-visible {
+    outline: 2px solid #a78bfa;
+    outline-offset: 2px;
+}
+
+.scenario-choice:disabled {
+    opacity: .6;
+    cursor: wait;
+}

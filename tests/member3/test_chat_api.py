@@ -1,4 +1,4 @@
-﻿import pytest
+import pytest
 
 from app import create_app
 
@@ -96,6 +96,7 @@ def test_live_mode_unavailable():
         "TESTING": True,
         "SECRET_KEY": "test-secret",
         "APP_MODE": "live",
+        "ENABLE_MEMBER1_ENGINE": False,
     })
 
     response = app.test_client().post(

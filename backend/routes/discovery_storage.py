@@ -289,6 +289,10 @@ from backend.database.discovery_repository import (
 )
 
 
+class InsufficientDiscoveryInput(IntegrationError):
+    """More conversation evidence is required."""
+
+
 @discovery_storage.post("/<conversation_id>/generate")
 def generate_discovery(conversation_id):
 
@@ -367,6 +371,16 @@ def generate_discovery(conversation_id):
                         "Mock results are not permitted."
                     )
 
+                if result.get("mode") == "member2_knowledge_matching":
+                    if (
+                        not result["opportunities"]
+                        or not result["hidden_strengths"]
+                        or not result["action_roadmap"]
+                    ):
+                        raise InsufficientDiscoveryInput(
+                            "More conversation evidence is required."
+                        )
+
                 return result
 
         stored = generate_persistent_discovery(
@@ -391,6 +405,15 @@ def generate_discovery(conversation_id):
             "CONVERSATION_CHANGED",
             "Your conversation has changed. Please generate discoveries again.",
             409,
+        )
+
+    except InsufficientDiscoveryInput:
+        return failure(
+            "INSUFFICIENT_DISCOVERY_INPUT",
+            "We are just getting to know you! Share more about "
+            "what you enjoy, what makes you curious, or something "
+            "you would love to create. Then try discovering again.",
+            400,
         )
 
     except IntegrationError as error:
